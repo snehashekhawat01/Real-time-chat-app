@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat - Real time with Node & Socket.io</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <img class="logo" src="./images/chat.jpg" alt="Chat Logo">
+  </nav>
+
+  <div class="container"></div>
+
+  <div class="send">
+    <form action="#" id="send-container">
+      <input type="text" name="MessageInp" id="MessageInp" placeholder="Type a message..." autocomplete="off">
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </div>
+
+  <!-- Load socket.io from your Node server -->
+  <script src="http://localhost:8000/socket.io/socket.io.js"></script>
+
+  <!-- Load your client-side JS -->
+  <script src="js/client.js"></script>
+</body>
+</html>
